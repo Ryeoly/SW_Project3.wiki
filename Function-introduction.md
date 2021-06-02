@@ -1,4 +1,4 @@
-# Feature introduction
+# Function
 
 - Top Bar
   - menu category
