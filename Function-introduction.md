@@ -20,8 +20,15 @@
   - login authentication
 
 - Shop
+  - genre, sort select
+  - paging
 
 - Detail
+  - visualize rating
+  - shopping cart
+  - youtube link
+  - game recommend
+  - review, Q&A board
 
 - My Page
   - edit my information
