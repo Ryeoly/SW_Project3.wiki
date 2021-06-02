@@ -1,11 +1,12 @@
-# Team
+TEAM
+===
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;팀장
+---
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;👑 2016722076 조현우(Hyunwoo-CHO)
 
-> # Leader
-> > 조현우
-======
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;팀원
+---
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* 2016722055 윤득렬(ryeoly)
 
-> # Members
-> > 윤득렬
-> > 고건영
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* 2016722046 고건영(dtree0520)
 
