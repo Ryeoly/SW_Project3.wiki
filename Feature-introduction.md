@@ -1,8 +1,4 @@
-# Software Engineering
-
-
-
-## Feature introduction
+# Feature introduction
 
 - Top Bar
   - menu category
